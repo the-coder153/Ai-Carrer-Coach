@@ -1,20 +1,26 @@
-# Full Stack AI Career Coach with Next JS, Neon DB, Tailwind, Prisma, Inngest, Shadcn UI Tutorial 🔥🔥
-## https://youtu.be/UbXpRv5ApKA
+AI Career Coach App
 
-![sensai](https://github.com/user-attachments/assets/eee79242-4056-4d19-b655-2873788979e1)
+An AI-powered career guidance application that helps users explore career paths, receive personalized recommendations, and prepare for interviews. Built with modern web technologies and AI models, this app acts as your personal career mentor.
 
-### Make sure to create a `.env` file with following variables -
+✨ Features
 
-```
-DATABASE_URL=
+🧑‍💼 Personalized Career Guidance – Tailored recommendations based on user profile, skills, and goals.
 
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-CLERK_SECRET_KEY=
+📊 Skill Gap Analysis – Identify missing skills and get suggestions for upskilling.
 
-NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
-NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
-NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/onboarding
-NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/onboarding
+🎯 Career Path Planning – Step-by-step guidance to reach your desired career.
 
-GEMINI_API_KEY=
-```
+
+🛠️ Tech Stack
+
+Frontend: React.js / Next.js
+
+Backend: Node.js +  Next.js API routes
+
+Database: PostgreSQL (Neon DB + Prisma)
+
+AI/ML: Google Gemini API
+
+Styling: Tailwind CSS, ShadCN UI
+
+Authentication: Clerk
